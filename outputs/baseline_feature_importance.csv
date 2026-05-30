@@ -1,0 +1,17 @@
+feature,importance
+osrm_distance,0.68240273
+cutoff_factor,0.15242855
+osrm_time,0.11725784
+route_type_encoded,0.0091881985
+source_center_freq_log,0.0072069056
+start_scan_to_end_scan,0.0053578266
+corridor_freq_log,0.005067014
+destination_center_freq_log,0.004536262
+actual_distance_to_destination,0.004433216
+segment_osrm_time,0.0023872934
+segment_osrm_distance,0.0023367326
+hour_of_day,0.0020072432
+is_night,0.001972756
+day_of_week,0.0013126611
+month,0.001294235
+is_weekend,0.00081052305
